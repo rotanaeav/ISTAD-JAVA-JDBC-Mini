@@ -1,24 +1,28 @@
 package co.istad.model;
 
 import co.istad.model.enums.CourseLevel;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
+import lombok.*;
 
 import java.math.BigDecimal;
 import java.sql.Timestamp;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
+@RequiredArgsConstructor
 public class Course {
-    private int courseId;
+    private Integer courseId;
+    @NonNull
     private String courseName;
     private String description;
+    @NonNull
     private String instructor;
+    @NonNull
     private BigDecimal price;
-    private int duration;
+    @NonNull
+    private Integer duration;
+    @NonNull
     private CourseLevel level;
-    private boolean isDeleted;
+    private Boolean isDeleted;
     private Timestamp createdAt;
     private Timestamp updatedAt;
 

@@ -11,7 +11,7 @@ public class DBConn {
     private static final String PASSWORD = "9903";
 
     private DBConn() {}
-    public static Connection getConnection() throws SQLException {
+    public static Connection getConn() throws SQLException {
         return DriverManager.getConnection(URL, USER, PASSWORD);
     }
 }
